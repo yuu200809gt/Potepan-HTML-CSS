@@ -1,0 +1,167 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    width: 100%;
+    box-shadow: 0px 15px 20px 0px rgba(0, 0, 0, 0.05) ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #fff;
+}
+
+.header-list {
+    list-style: none;
+    align-items: center;
+    display: flex;
+    gap: 40px;
+    margin-top: 10px;
+    padding: 0;
+}
+
+.header-logoitem {
+    display: block;
+    height: 20px;
+    width: auto;    
+    padding: 20px;
+    justify-content: flex-start;
+}
+
+.header-listitem {
+    display: block;
+    margin-right: 40px;
+}
+
+.header-listitem:hover {
+    opacity: 0.8;
+}
+
+.header-listitemURL {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+}
+
+.header-listitemURL_button {
+    display: inline-block;
+    font-size: 12px;
+    text-decoration: none;
+    background-color: orange;
+    font-weight: 700;    
+    color: #fff;
+    border-radius: 38px;
+    padding: .75rem 1.5rem;
+}
+
+
+@media screen and (min-width: 768px) {
+    .header-listitemURL_button {
+    transition: opacity 0.5s;
+    }
+}
+
+.header-listitemURL>span {
+    display: block;
+    text-align: center;
+    font-weight: 700;
+}
+
+.FirstView__bg-image--left-rectangle {
+    top: 20px;
+    left: 0;
+}
+
+.FirstView__bg-image--right-rectangle {
+    right: -20px;
+    bottom:  300px;
+}
+
+.FirstView__bg-image--fill-rectangle {
+    top: 80px;
+    left: 50px;
+}
+
+.FirstView__bg-image--main-visual {
+    top: 0px;
+    right: -20px;
+    bottom: 50px;
+}
+
+.FirstView__whole-image {
+    display: none;
+}
+
+img.lazy {
+    min-height: 1px;
+}
+
+img {
+    border: 0;
+    vertical-align: middle;
+}
+
+.FirstView__bg-image {
+    position: absolute;
+    z-index: -1;
+}
+
+.Front_container {
+    max-width: 1040px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    padding-top: 219px;
+}
+
+.Frontcontent {
+    position: relative;
+    width: fit-content;
+}
+
+.Frontcontent_title {
+    color: #333;
+    font-family: "Lato", sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 63px;
+    margin-bottom: 16px;
+}
+
+.FrontViewContent__badge-image {
+    position: absolute;
+    top: -105px;
+    right: -150px;
+}
+
+.Frontcontent_button {
+    display: flex;
+    font-size: 16px;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center ;
+    text-decoration: none;
+    flex-direction: column;
+    text-align: center;
+    background-color: orange;
+    color: #fff;
+    border-radius: 38px;
+    height: 64px;
+}
+
+.Frontcontent_button:hover {
+    opacity: 0.8;
+}
+
+@media screen and (min-width: 768px) {
+    .Frontcontent_button {
+    transition: opacity 0.5;
+    }
+}
+
+.Frontcontent_infomation {
+    font-size: 12px;
+    line-height: 16px;
+}
